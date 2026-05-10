@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Solar System</title>
+    <style>
+        .alert {
+            color:lavenderblush ;
+            background-color:burlywood ;
+            padding: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="heading">Welcome</h1>
+    <p>Hello</p>
+    <p>Are you ready to learn about the Solar Sytem</p>
+    <script>
+        let div = document.createElement('div');
+        div.id = "paragraph";
+        div.className = "alert";
+        div.innerHTML = "<p>Our solar system consists of a hot, central star (the Sun) and eight main planets, along with dwarf planets, moons, and asteroids. The four inner rocky planets are Mercury, Venus, Earth where we humans,plants and animals, and Mars, while the four outer which are made from gas are Jupiter, Saturn, Uranus, and Neptune, all orbiting within the Milky Way galaxy</p>";
+        document.body.append(div);
+        let heading = document.getElementById("heading");
+        heading.innerHTML= "	&#128515;	&#128515;	&#128515;	&#128515;	&#128515;";
+    </script>
+</body>
+
+</html>
